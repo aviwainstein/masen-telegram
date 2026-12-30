@@ -37576,7 +37576,7 @@ public class ChatActivity extends BaseFragment implements
     }
 
     private void openDiscussionMessageChat(long chatId, MessageObject originalMessage, int messageId, long linkedChatId, int maxReadId, int highlightMsgId, MessageObject fallbackMessage) {
-        // MasenGram: comments under channel posts are blocked. Megagroup
+        // KosherGram: comments under channel posts are blocked. Megagroup
         // reply threads (not channel comments) keep working.
         if (currentChat != null && currentChat.broadcast && !currentChat.megagroup) {
             return;
@@ -39286,7 +39286,7 @@ public class ChatActivity extends BaseFragment implements
                     messageCell.isMonoForum = ChatObject.isMonoForum(currentChat);
                     messageCell.isForumGeneral = ChatObject.isForum(currentChat) && isTopic && getTopicId() == 1;
                     messageCell.isThreadChat = (threadMessageId != 0 || messageCell.isForum && isTopic) && !messageCell.isMonoForum;
-                    // MasenGram: channel comments are disabled, so never draw the comments button.
+                    // KosherGram: channel comments are disabled, so never draw the comments button.
                     messageCell.hasDiscussion = false;
                     messageCell.isPinned = chatMode == 0 && (pinnedMessageObjects.containsKey(message.getId()) || groupedMessages != null && !groupedMessages.messages.isEmpty() && pinnedMessageObjects.containsKey(groupedMessages.messages.get(0).getId()));
                     messageCell.linkedChatId = chatMode != MODE_SCHEDULED && chatMode != MODE_WELCOME_MESSAGES && chatInfo != null ? chatInfo.linked_chat_id : 0;

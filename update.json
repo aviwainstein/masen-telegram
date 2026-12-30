@@ -1,7 +1,7 @@
 {
   "versionName": "13.4.6",
   "versionCode": 74219,
-  "apkUrl": "https://github.com/aviwainstein/masen-telegram/releases/download/v13.4.6/masengram-v13.4.6.apk",
-  "sha256": "01effc46272c1f9def5acc3d7cdb71d2056bf8d50b7c61a9c95e25765f42f2ef",
-  "notes": "MasenGram v13.4.6 — חיפוש בעייתי חסום, אין כניסה לתגובות בערוצים."
+  "apkUrl": "https://github.com/aviwainstein/kosher-telegram/releases/download/v13.4.6-kosher/koshergram-v13.4.6.apk",
+  "sha256": "ca41d52e3c8fff5c2cdf440f1f5c05caa9f960e7a29adbc6a5778eccfaf0bc91",
+  "notes": "KosherGram v13.4.6 — חיפוש בעייתי חסום, אין כניסה לתגובות בערוצים. שינוי שם מ־MasenGram: נדרשת התקנה נקייה והתחברות מחדש."
 }

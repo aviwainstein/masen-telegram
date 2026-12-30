@@ -7,7 +7,7 @@ import java.util.List;
 import java.util.Set;
 
 /**
- * MasenGram content filter (added by the fork, not part of upstream Telegram).
+ * KosherGram content filter (added by the fork, not part of upstream Telegram).
  *
  * Blocks global-search queries that contain problematic words, using the same
  * word lists and normalization as Avi's "Masen" filter app (explicit words +
@@ -16,7 +16,7 @@ import java.util.Set;
  * (phrases match consecutive tokens) to avoid false positives such as "sex"
  * inside "Sussex", with Hebrew prefix and English plural variants.
  */
-public final class MasenFilter {
+public final class KosherFilter {
 
     private static final String[] BLOCKED_WORDS = {
         "פורנו",
@@ -223,7 +223,7 @@ public final class MasenFilter {
         "unterwäsche"
     };
 
-    private MasenFilter() {}
+    private KosherFilter() {}
 
     public static boolean isBlockedQuery(String query) {
         if (query == null || query.trim().isEmpty()) {

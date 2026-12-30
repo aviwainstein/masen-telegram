@@ -11960,7 +11960,7 @@ public class MessageObject {
     }
 
     public boolean hasReplies() {
-        // MasenGram: channel comments are not shown as replies.
+        // KosherGram: channel comments are not shown as replies.
         return messageOwner.replies != null && !messageOwner.replies.comments && messageOwner.replies.replies > 0;
     }
 
@@ -11968,7 +11968,7 @@ public class MessageObject {
         if (messageOwner.action != null) {
             return false;
         }
-        // MasenGram: no thread view for channel comments.
+        // KosherGram: no thread view for channel comments.
         if (messageOwner.replies != null && messageOwner.replies.comments) {
             return false;
         }

@@ -38,7 +38,7 @@ import org.telegram.messenger.ContactsController;
 import org.telegram.messenger.DialogObject;
 import org.telegram.messenger.FileLog;
 import org.telegram.messenger.LocaleController;
-import org.telegram.messenger.MasenFilter;
+import org.telegram.messenger.KosherFilter;
 import org.telegram.messenger.MediaDataController;
 import org.telegram.messenger.MessageObject;
 import org.telegram.messenger.MessagesController;
@@ -1119,9 +1119,9 @@ public class DialogsSearchAdapter extends RecyclerListView.SelectionAdapter {
             ConnectionsManager.getInstance(currentAccount).cancelRequest(searchHashtagRequest, true);
             searchHashtagRequest = -1;
         }
-        // MasenGram: blocked search words produce no search at all.
+        // KosherGram: blocked search words produce no search at all.
         String query;
-        if (MasenFilter.isBlockedQuery(text)) {
+        if (KosherFilter.isBlockedQuery(text)) {
             query = "";
         } else if (text != null) {
             query = text.trim();

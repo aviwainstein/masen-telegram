@@ -3586,7 +3586,7 @@ public class LaunchActivity extends BasePermissionsActivity implements INavigati
         if (chat == null) {
             return 0;
         }
-        // MasenGram: deep links into channel comments are blocked.
+        // KosherGram: deep links into channel comments are blocked.
         if (commentId != null && chat.broadcast && !chat.megagroup && !chat.forum) {
             if (dismissLoading != null) {
                 dismissLoading.run();

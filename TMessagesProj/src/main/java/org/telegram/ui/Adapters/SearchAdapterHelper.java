@@ -19,7 +19,7 @@ import org.telegram.messenger.AndroidUtilities;
 import org.telegram.messenger.ChatObject;
 import org.telegram.messenger.ContactsController;
 import org.telegram.messenger.FileLog;
-import org.telegram.messenger.MasenFilter;
+import org.telegram.messenger.KosherFilter;
 import org.telegram.messenger.MessageObject;
 import org.telegram.messenger.MessagesController;
 import org.telegram.messenger.MessagesStorage;
@@ -118,8 +118,8 @@ public class SearchAdapterHelper {
             ConnectionsManager.getInstance(currentAccount).cancelRequest(reqId, true);
         }
         pendingRequestIds.clear();
-        // MasenGram: never send a blocked query to the server.
-        if (query == null || MasenFilter.isBlockedQuery(query)) {
+        // KosherGram: never send a blocked query to the server.
+        if (query == null || KosherFilter.isBlockedQuery(query)) {
             groupSearch.clear();
             groupSearchMap.clear();
             globalSearch.clear();
